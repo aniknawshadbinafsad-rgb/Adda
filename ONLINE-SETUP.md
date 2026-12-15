@@ -22,7 +22,7 @@
 3. যে `firebaseConfig = { ... }` দেখাবে, **সেটা কপি করে Claude-কে পাঠাও** (অথবা `online-config.js`-এ `window.JODA_FIREBASE = { ... };` হিসেবে বসাও)।
 
 ## ধাপ ৫: নিজের সাইটের ঠিকানা যোগ করো
-**Authentication → Settings → Authorized domains → Add domain** চাপো, দাও `aniknawshadbinafsad-rgb.github.io`।
+**Authentication → Settings → Authorized domains → Add domain** চাপো, দাও `addaludu.netlify.app`।
 
 ## প্রশ্ন
 **এই সেটিং কি গোপন রাখতে হবে?** না। রুমের সুরক্ষা আসে ধাপ ৩-এর Rules থেকে।

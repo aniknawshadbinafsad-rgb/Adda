@@ -1,5 +1,5 @@
 // Offline support: the game keeps working with no internet once it has been opened once.
-const CACHE = 'adda-v3';
+const CACHE = 'adda-v4';
 const CORE = ['./', './index.html', './privacy.html', './manifest.webmanifest', './online-config.js',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon-48.png'];
 

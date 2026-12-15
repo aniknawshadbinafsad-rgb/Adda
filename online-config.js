@@ -1,10 +1,11 @@
-// Online play settings. See ONLINE-SETUP.md for how to get these values from Firebase.
-// Replace null with your Firebase web app config, for example:
-// window.JODA_FIREBASE = {
-//   apiKey: "AIza...",
-//   authDomain: "adda-games.firebaseapp.com",
-//   databaseURL: "https://adda-games-default-rtdb.asia-southeast1.firebasedatabase.app",
-//   projectId: "adda-games",
-//   appId: "1:123:web:abc"
-// };
-window.JODA_FIREBASE = window.JODA_FIREBASE || null;
+// Online play settings: the Firebase project "adda-ludu" (see ONLINE-SETUP.md).
+// These values are meant to be public; the database rules in firebase/database.rules.json keep rooms safe.
+window.JODA_FIREBASE = window.JODA_FIREBASE || {
+  apiKey: "AIzaSyB1iTIxV1jYxjmSzk2qYE8prniOji-jVGo",
+  authDomain: "adda-ludu.firebaseapp.com",
+  databaseURL: "https://adda-ludu-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "adda-ludu",
+  storageBucket: "adda-ludu.firebasestorage.app",
+  messagingSenderId: "104627854271",
+  appId: "1:104627854271:web:d452d65da9f798a7649f0a"
+};
